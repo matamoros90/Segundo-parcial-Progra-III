@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Productos App",
+    "slug": "productos-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.umg.productosapp"
+    },
+    "ios": {
+      "bundleIdentifier": "com.umg.productosapp",
+      "supportsTablet": true
+    }
+  }
+}

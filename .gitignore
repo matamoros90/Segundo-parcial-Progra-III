@@ -1,0 +1,16 @@
+# Backend
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+!backend/target/productos-0.0.1-SNAPSHOT.jar
+
+# Frontend
+frontend/node_modules/
+frontend/.expo/
+frontend/.watchmanconfig
+
+# Sistema
+.DS_Store
+*.log
+/tmp/
